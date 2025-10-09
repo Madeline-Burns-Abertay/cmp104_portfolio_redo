@@ -5,10 +5,11 @@ using namespace std;
 #ifndef input
 #define input
 
-enum token {
+typedef enum token {
 	LOOK_AROUND,
 	PICK_UP,
-	USE
+	USE,
+	UNLOCK
 };
 
 static vector<token> tokenize(istream stream, string in);
