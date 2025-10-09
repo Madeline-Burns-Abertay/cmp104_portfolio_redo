@@ -1,11 +1,15 @@
 #include <iostream>
 #include <string>
+#include <sstream>
+#include <algorithm>
+#include <iterator>
 #include <vector>
 using namespace std;
 #ifndef input
 #define input
 
 typedef enum token {
+	ERROR,
 	LOOK_AROUND,
 	PICK_UP,
 	USE,
